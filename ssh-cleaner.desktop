@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=SSH Directory Cleaner
+Comment=Permanently delete ~/.ssh or a selected SSH directory
+Exec=python3 /home/blackbox/.gemini/antigravity/scratch/ssh-cleaner/ssh_cleaner.py
+Icon=user-trash-full
+Terminal=false
+Categories=Utility;System;
